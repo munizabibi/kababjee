@@ -1,0 +1,382 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.logo img {
+  width: 100px;
+  height: auto;
+}
+
+.logo h1 {
+  font-family: "Brush Script MT", cursive;
+  font-size: 40px;
+  color: red;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #0073e6;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: red;
+}
+
+ .one {
+    background-color: black;
+    color: #ccc;
+   box-sizing: border-box;
+  padding: 50px;
+} 
+     .video-container {
+  position: relative;
+  width: 100%;
+  height: 80vh;   
+  overflow: hidden;
+}
+
+.video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* video ko stretch nahi karega, cut karke fit karega */
+}
+
+    .video-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      background: rgba(0,0,0,0.5);
+      padding: 20px 40px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .one {
+      background-color: black;
+      color: #ccc;
+      padding: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+    }
+    .about-text, .about-img {
+      width: 50%;
+    }
+    .about-text {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      line-height: 3.5;
+    }
+    .about-text h1 {
+      color: #fff;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    .about-img img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .specialities {
+      text-align: center;
+      margin: 50px 0 30px 0;
+    }
+    .specialities h1 {
+      font-size: 36px;
+      font-weight: bold;
+    }
+   body {
+      font-family: Arial, sans-serif;
+    }
+
+    
+.about-img {
+  position: relative;
+  display: inline-block;
+  width: 100%;   
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Overlay slider container */
+.card-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;              
+  display: flex;
+  justify-content: center;  
+}
+
+/* Card container */
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+
+/* Individual card */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  width: 250px;         
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+    .card button {
+      background: red;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Navigation Buttons */
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 30px;
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    .prev-btn {
+      left: 10px;
+    }
+
+    .next-btn {
+      right: 10px;
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .call-now {
+      text-align: center;
+      margin: 50px 0;
+      background-color: grey;
+    }
+    .call-now h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .call-now button {
+      background: red;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    .dis{
+        text-align: center;
+      margin: 50px 0;
+    }
+    .gal{
+      text-align: center;
+      margin: 50px 0;
+    }
+    
+    .hero {
+  position: relative;
+  width: 100%;
+  max-width: 1000px; 
+  margin: auto;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px; 
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  background: rgba(0, 0, 0, 0.5); 
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.hero-content .logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.hero-content h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.loc{
+  text-align: center;
+
+}
+ body {
+      background: #1c1c1c;
+      color: #f0c040;
+      font-family: Arial, sans-serif;
+    }
+    .location-card {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .location-card img {
+      width: 100%;
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    }
+    .location-card img:hover {
+      transform: scale(1.05);
+    }
+    .location-name {
+      margin-top: 10px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .location-name i {
+      color: red;
+      margin-right: 6px;
+    }
+     body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  position: relative;
+  background: url("https://kababjees.com/images/highway%20pic2.jpg") no-repeat center center/cover;
+  color: white;
+  padding: 60px 20px;
+}
+
+.footer-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-col h3 {
+  color: #ffcc00;
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.footer-col span {
+  color: #ffcc00;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: white;
+  margin-right: 10px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffcc00;
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
